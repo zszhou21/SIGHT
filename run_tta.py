@@ -2,7 +2,7 @@
 """SIGHT test-time adaptation runner.
 
 Usage:
-    python run.py --data data/harth --target S032 --ckpt outputs/source_cnn.pt --num-classes 5
+    python run_tta.py --data data/harth --target S032 --ckpt outputs/source_cnn.pt --num-classes 5
 """
 
 import argparse

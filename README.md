@@ -9,7 +9,7 @@ This is the official repository for the paper ["Temporal Structure Matters for E
 
 ## Overview
 
-We propose **SIGHT**, a lightweight, backpropagation-free test-time adaptation (TTA) method tailored for real-time edge deployment in wearable human activity recognition (WHAR), which explicitly leverages the temporal structure of the WHAR streams. SIGHT quantifies predictive surprise to modulate temporal inertia by comparing the current feature against a prototype-based expected state, and then uses the deviation to direct geometry-aware transition routing via attentional prototype alignment, further informed by stream-level habit tracking.
+We propose **SIGHT**, a lightweight, backpropagation-free test-time adaptation (TTA) method tailored for real-time edge deployment in wearable human activity recognition (WHAR), which explicitly leverages the temporal structure of WHAR streams. SIGHT quantifies predictive surprise to modulate temporal inertia by comparing the current feature against a prototype-based expected state, and then uses the deviation to direct geometry-aware transition routing via attentional prototype alignment, further informed by stream-level habit tracking.
 
 ## Environmental Setup
 
@@ -23,15 +23,20 @@ pip install torch numpy scikit-learn
 
 ### Run SIGHT
 
-Provide a compatible model checkpoint through `--ckpt`, then run TTA on a chronologically ordered target subject stream:
+Provide a model checkpoint through `--ckpt`, then run TTA on a chronologically ordered target subject stream:
 
 ```bash
-python run.py --data data/harth --target S032 --ckpt outputs/source_cnn.pt --num-classes 5
+python run_tta.py \
+  --ckpt <PATH_TO_CHECKPOINT> \
+  --data <PATH_TO_TARGET_DATA> \
+  --target <TARGET_SUBJECT> \
+  --num_classes <NUM_CLASSES> \
+  ...
 ```
 
 ### Configuration Items
 
-All hyperparameters are set via `argparse` in `run.py`:
+All hyperparameters are set via `argparse` in [`run_tta.py`](run_tta.py):
 
 | Arg | Default | Description |
 |---|---|---|
@@ -41,12 +46,12 @@ All hyperparameters are set via `argparse` in `run.py`:
 | `--eta-h` | 0.05 | Habit-vector learning rate |
 | `--tau` | 0.05 | KVA temperature |
 
-Model architecture (channels, kernel sizes, etc.) is also configurable via CLI args.
+> Model architecture (channels, kernel sizes, etc.) and other settings are also configurable via CLI args. Please refer to the `argparse` section in [`run_tta.py`](run_tta.py) for a complete list of configurable parameters.
 
 
 ## Citation
 
-If you find this work useful, please cite:
+If you find this work useful, please cite our paper:
 
 ```
 @misc{zhou2026sight,
