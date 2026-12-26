@@ -9,7 +9,7 @@ This is the official code repository for the paper ["Temporal Structure Matters 
 
 ## Overview
 
-We propose **SIGHT**, a lightweight, backpropagation-free test-time adaptation (TTA) method tailored for real-time edge deployment in wearable human activity recognition (WHAR), which explicitly leverages the temporal structure of WHAR streams. SIGHT quantifies predictive surprise to modulate temporal inertia by comparing the current feature against a prototype-based expected state, and then uses the deviation to direct geometry-aware transition routing via attentional prototype alignment, further informed by stream-level habit tracking.
+We propose **SIGHT**, a lightweight, backpropagation-free test-time adaptation (TTA) method tailored for real-time edge deployment in wearable human activity recognition (WHAR), which explicitly leverages the temporal structure of WHAR streams. SIGHT quantifies predictive surprise to modulate temporal inertia by comparing the current feature against a prototype-based expected state, and then uses the deviation to direct geometry-aware transition routing via attentional prototype alignment, further calibrated by stream-level habit tracking.
 
 ## Environmental Setup
 
