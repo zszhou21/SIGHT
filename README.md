@@ -5,7 +5,7 @@
     <a href="https://github.com/zszhou21/SIGHT"><img src="https://img.shields.io/badge/github-repo-blue?logo=github" alt="GitHub Repository"></a>
 </div>
 
-This is the official repository for the paper ["Temporal Structure Matters for Efficient Test-Time Adaptation in Wearable Human Activity Recognition"](https://arxiv.org/abs/2605.04617) by Zishu Zhou, Zaipeng Xie, and Xuanyao Jie, which has been accepted to the Forty-First AAAI Conference on Artificial Intelligence (**AAAI 2027**).
+This is the official code repository for the paper ["Temporal Structure Matters for Efficient Test-Time Adaptation in Wearable Human Activity Recognition"](https://arxiv.org/abs/2605.04617) by Zishu Zhou, Zaipeng Xie, and Xuanyao Jie, which has been accepted to the Forty-First AAAI Conference on Artificial Intelligence (**AAAI-27**) as an **oral**.
 
 ## Overview
 
