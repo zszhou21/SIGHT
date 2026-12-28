@@ -10,7 +10,7 @@ This is the official code repository for the paper ["Temporal Structure Matters 
 
 ## Overview
 
-We propose **SIGHT**, a lightweight, backpropagation-free test-time adaptation (TTA) method tailored for real-time edge deployment in wearable human activity recognition (WHAR), which explicitly leverages the temporal structure of WHAR streams. SIGHT quantifies predictive surprise to modulate temporal inertia by comparing the current feature against a prototype-based expected state, and then uses the deviation to direct geometry-aware transition routing via attentional prototype alignment, further calibrated by stream-level habit tracking. Online, it continuously updates both the habit vector and source-anchored prototypes to track evolving shifts
+We propose **SIGHT**, a lightweight, backpropagation-free test-time adaptation (TTA) method tailored for real-time edge deployment in wearable human activity recognition (WHAR), which explicitly leverages the temporal structure of WHAR streams. SIGHT quantifies predictive surprise to modulate temporal inertia by comparing the current feature against a prototype-based expected state, and then uses the deviation to direct geometry-aware transition routing via attentional prototype alignment, further calibrated by stream-level habit tracking. Online, it continuously updates both the habit vector and source-anchored prototypes to track evolving shifts.
 
 ## Environmental Setup
 
@@ -24,7 +24,7 @@ pip install torch numpy scikit-learn
 
 ### Run SIGHT
 
-Provide a model checkpoint through `--ckpt`, then run TTA on a chronologically ordered target subject stream:
+Run the following command to perform test-time adaptation on the target subject stream:
 
 ```bash
 python run_tta.py \
