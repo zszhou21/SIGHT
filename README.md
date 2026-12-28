@@ -1,15 +1,16 @@
 # ⌚️ Temporal Structure Matters for Efficient Test-Time Adaptation in Wearable Human Activity Recognition
 
 <div>
-    <a href="https://arxiv.org/abs/2605.04617"><img src="https://img.shields.io/badge/arXiv-2605.04617-b31b1b.svg" alt="arXiv"></a>&nbsp;
-    <a href="https://github.com/zszhou21/SIGHT"><img src="https://img.shields.io/badge/github-repo-blue?logo=github" alt="GitHub Repository"></a>
+    <a href="https://arxiv.org/abs/2605.04617"><img src="https://img.shields.io/badge/arXiv-2605.04617-b31b1b.svg?logo=arXiv" alt="arXiv"></a>&nbsp;
+    <a><img src="https://img.shields.io/badge/AAAI-2027_Oral-1C3C70.svg" alt="AAAI-27 Oral"></a>&nbsp;
+    <a href="https://github.com/zszhou21/SIGHT"><img src="https://img.shields.io/badge/github-repo-blue?logo=github" alt="GitHub Repository"></a>&nbsp;
 </div>
 
 This is the official code repository for the paper ["Temporal Structure Matters for Efficient Test-Time Adaptation in Wearable Human Activity Recognition"](https://arxiv.org/abs/2605.04617) by Zishu Zhou, Zaipeng Xie, and Xuanyao Jie, which has been accepted to the Forty-First AAAI Conference on Artificial Intelligence (**AAAI-27**) as an **oral**.
 
 ## Overview
 
-We propose **SIGHT**, a lightweight, backpropagation-free test-time adaptation (TTA) method tailored for real-time edge deployment in wearable human activity recognition (WHAR), which explicitly leverages the temporal structure of WHAR streams. SIGHT quantifies predictive surprise to modulate temporal inertia by comparing the current feature against a prototype-based expected state, and then uses the deviation to direct geometry-aware transition routing via attentional prototype alignment, further calibrated by stream-level habit tracking.
+We propose **SIGHT**, a lightweight, backpropagation-free test-time adaptation (TTA) method tailored for real-time edge deployment in wearable human activity recognition (WHAR), which explicitly leverages the temporal structure of WHAR streams. SIGHT quantifies predictive surprise to modulate temporal inertia by comparing the current feature against a prototype-based expected state, and then uses the deviation to direct geometry-aware transition routing via attentional prototype alignment, further calibrated by stream-level habit tracking. Online, it continuously updates both the habit vector and source-anchored prototypes to track evolving shifts
 
 ## Environmental Setup
 
